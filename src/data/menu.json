@@ -1,0 +1,347 @@
+{
+  "burguers": [
+    {
+      "id": 1,
+      "nombre": "BURGER CLASSIC + FRITAS",
+      "descripcion": "Pan de papa, cheddar, medallón de carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "simple": 8000,
+        "doble": 10000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 2,
+      "nombre": "BURGER CHARLY VERDURAS + FRITAS",
+      "descripcion": "Pan de papa, muzzarella, verduras asadas, medallón de carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "simple": 9000,
+        "doble": 11000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 3,
+      "nombre": "BURGER NAPO + FRITAS",
+      "descripcion": "Pan de papa, muzzarella, tomate triturado, medallón de carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "simple": 9000,
+        "doble": 11000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 4,
+      "nombre": "BURGER ESPACIAL + FRITAS",
+      "descripcion": "Pan de papa, huevo, queso tybo, jamón cocido, medallón de carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "simple": 10000,
+        "doble": 12000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 5,
+      "nombre": "BURGER BACON + FRITAS",
+      "descripcion": "Pan de papa, bacon, queso cheddar, medallón de carne, barbacoa",
+      "precios": {
+        "simple": 10000,
+        "doble": 12000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 6,
+      "nombre": "BURGER CARAMELO + FRITAS",
+      "descripcion": "Pan de papa, cebolla caramelizada, medallón de carne, tomate, lechuga, ketchup",
+      "precios": {
+        "simple": 9000,
+        "doble": 11000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 7,
+      "nombre": "BURGER 4 QUESOS + FRITAS",
+      "descripcion": "Pan de papa, (mozzarella, sardo, parmesano, roquefort), medallón de carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "simple": 9500,
+        "doble": 11500
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 8,
+      "nombre": "BURGER VEGETARIANA + FRITAS",
+      "descripcion": "Pan de papa, queso cheddar, medallón casero (lenteja, zapallo y ajo), lechuga, tomate, mayo de ajo",
+      "precios": {
+        "simple": 8000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    }
+  ],
+  "pizzas": [
+    {
+      "id": 101,
+      "nombre": "PIZZA MARGARITA",
+      "descripcion": "Mozzarella, tomate triturado, albahaca fresca, aceite de oliva",
+      "precios": {
+        "4 Porciones": 7000,
+        "8 Porciones": 13500,
+        "12 Porciones": 19500
+      },
+      "imagen": "/images/pizzas/pizza-margarita.webp"
+    },
+    {
+      "id": 102,
+      "nombre": "PIZZA CHARLY VERDURAS",
+      "descripcion": "Tomate triturado, mozzarella, aceitunas, verduras asadas (pimiento,cebolla,morrón,berenjena)",
+      "precios": {
+        "4 Porciones": 7500,
+        "8 Porciones": 14000,
+        "12 Porciones": 19500
+      },
+      "imagen": "/images/pizzas/pizza-verduras.webp"
+    },
+    {
+      "id": 103,
+      "nombre": "PIZZA SPACIAL CHARLY'S",
+      "descripcion": "Mozzarella, tomate triturado, jamón cocido, morrón, huevo, aceitunas",
+      "precios": {
+        "4 Porciones": 8500,
+        "8 Porciones": 16000,
+        "12 Porciones": 24000
+      },
+      "imagen": "/images/pizzas/pizza-spacial.webp"
+    },
+    {
+      "id": 104,
+      "nombre": "PIZZA PALMITOS",
+      "descripcion": "Masa madre, tomate, muzzarella, jamón, palmitos, morrón, huevo, salsa golf",
+      "precios": {
+        "4 Porciones": 8500,
+        "8 Porciones": 16000,
+        "12 Porciones": 24000
+      },
+      "imagen": "/images/pizzas/pizza-palmitos.webp"
+    },
+    {
+      "id": 105,
+      "nombre": "PIZZA 4 MIL QUESOS",
+      "descripcion": "Tomate, muzzarella, sardo, roquefort, parmesano",
+      "precios": {
+        "4 Porciones": 8500,
+        "8 Porciones": 16000,
+        "12 Porciones": 24000
+      },
+      "imagen": "/images/pizzas/pizza-4quesos.webp"
+    },
+    {
+      "id": 106,
+      "nombre": "PIZZA LOCO BETO",
+      "descripcion": "Tomate, muzzarella, sardo, jamón crudo, rúcula, aceite oliva",
+      "precios": {
+        "4 Porciones": 8500,
+        "8 Porciones": 16000,
+        "12 Porciones": 24000
+      },
+      "imagen": "/images/pizzas/pizza-locobeto.webp"
+    },
+    {
+      "id": 107,
+      "nombre": "PIZZA AMERICANA",
+      "descripcion": "Tomate, muzzarella, panceta, huevo frito, barbacoa",
+      "precios": {
+        "4 Porciones": 8500,
+        "8 Porciones": 16000,
+        "12 Porciones": 24000
+      },
+      "imagen": "/images/pizzas/pizza-american.webp"
+    },
+    {
+      "id": 108,
+      "nombre": "PIZZA NAPO CHARLY",
+      "descripcion": "Tomate, muzzarella, tomate en rodajas, chorizo picante",
+      "precios": {
+        "4 Porciones": 7000,
+        "8 Porciones": 14000,
+        "12 Porciones": 19000
+      },
+      "imagen": "/images/pizzas/pizza-napo.webp"
+    },
+    {
+      "id": 109,
+      "nombre": "PIZZA PEPPERONI",
+      "descripcion": "Tomate, muzzarella, calabresa, aceitunas",
+      "precios": {
+        "4 Porciones": 8000,
+        "8 Porciones": 15500,
+        "12 Porciones": 23000
+      },
+      "imagen": "/images/pizzas/pizza-peperoni.webp"
+    },
+    {
+      "id": 110,
+      "nombre": "PIZZA ANANA",
+      "descripcion": "Tomate, muzzarella, jamón, ananá, azúcar mascabo, cerezas",
+      "precios": {
+        "4 Porciones": 8500,
+        "8 Porciones": 17000,
+        "12 Porciones": 24500
+      },
+      "imagen": "/images/pizzas/pizza-anana.webp"
+    },
+    {
+      "id": 111,
+      "nombre": "PIZZA FUGAZETA",
+      "descripcion": "Masa madre, muzzarella, jamón, cebolla salteada, aceitunas",
+      "precios": {
+        "4 Porciones": 8000,
+        "8 Porciones": 15500,
+        "12 Porciones": 23000
+      },
+      "imagen": "/images/pizzas/pizza-fugazeta.webp"
+    },
+    {
+      "id": 112,
+      "nombre": "PIZZA GAUCHO CARLOS",
+      "descripcion": "Masa madre, muzzarella, jamón, lomo ternera, mayonesa de ajo, aceitunas",
+      "precios": {
+        "4 Porciones": 9000,
+        "8 Porciones": 17000,
+        "12 Porciones": 25000
+      },
+      "imagen": "/images/pizzas/pizza-gauchocarlos.webp"
+    }
+  ],
+  "lomos": [
+    {
+      "id": 201,
+      "nombre": "PACHATA CHARLY",
+      "descripcion": "Queso tybo, jamón cocido, carne, tomate, lechuga",
+      "precios": {
+        "": 17500
+      },
+      "imagen": "/images/pizzas/pachata.webp"
+    },
+    {
+      "id": 202,
+      "nombre": "LOMO RADICAL",
+      "descripcion": "Queso tybo, carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "común (200gr carne)": 15500,
+        "gigante (400gr carne)": 33000
+      },
+      "imagen": "/images/pizzas/lomo-clasico.webp"
+    },
+    {
+      "id": 203,
+      "nombre": "LOMO 4 QUESO",
+      "descripcion": "4 quesos, carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "común (200gr carne)": 17000,
+        "gigante (400gr carne)": 32000
+      },
+      "imagen": "/images/pizzas/lomo-clasico.webp"
+    },
+    {
+      "id": 204,
+      "nombre": "LOMO ROQUEFORT",
+      "descripcion": "Muzzarella, roquefort, carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "común (200gr carne)": 17000,
+        "gigante (400gr carne)": 32000
+      },
+      "imagen": "/images/pizzas/lomo-clasico.webp"
+    },
+    {
+      "id": 205,
+      "nombre": "LOMO LOCO BETO",
+      "descripcion": "Huevo, bacon, carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "común (200gr carne)": 17500,
+        "gigante (400gr carne)": 33000
+      },
+      "imagen": "/images/pizzas/lomo-spacial.webp"
+    },
+    {
+      "id": 206,
+      "nombre": "LOMO NAPO",
+      "descripcion": "Muzzarella, tomate triturado, carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "común (200gr carne)": 16500,
+        "gigante (400gr carne)": 31000
+      },
+      "imagen": "/images/pizzas/lomo-clasico.webp"
+    },
+    {
+      "id": 207,
+      "nombre": "LOMO CHARLY VERDURA",
+      "descripcion": "Muzzarella, verduras asadas, carne, lechuga, mayo de ajo",
+      "precios": {
+        "común (200gr carne)": 16500,
+        "gigante (400gr carne)": 31000
+      },
+      "imagen": "/images/pizzas/lomo-clasico.webp"
+    },
+    {
+      "id": 208,
+      "nombre": "LOMO AL PLATO",
+      "descripcion": "Huevo frito, jamón cocido, queso tybo, carne, tomate, lechuga, papas fritas",
+      "precios": {
+        "": 17000
+      },
+      "imagen": "/images/pizzas/lomo-clasico.webp"
+    }
+  ],
+  "papas": [
+    {
+      "id": 301,
+      "nombre": "PAPAS FRITAS MEDIANA",
+      "precios": {
+        "": 5000
+      },
+      "imagen": "/images/pizzas/papas.webp"
+    },
+    {
+      "id": 302,
+      "nombre": "PAPAS FRITAS GRANDE",
+      "precios": {
+        "": 7000
+      },
+      "imagen": "/images/pizzas/papas.webp"
+    },
+    {
+      "id": 303,
+      "nombre": "PAPAS FRITAS GRANDE PROVENZAL",
+      "precios": {
+        "": 7500
+      },
+      "imagen": "/images/pizzas/papasprovenzal.webp"
+    },
+    {
+      "id": 304,
+      "nombre": "PAPAS FRITAS GRANDE SALSA CHEDDAR",
+      "precios": {
+        "": 8000
+      },
+      "imagen": "/images/pizzas/papascheddar.webp"
+    },
+    {
+      "id": 305,
+      "nombre": "PAPAS FRITAS GRANDE JAMON, QUESO Y HUEVO",
+      "precios": {
+        "": 8500
+      },
+      "imagen": "/images/pizzas/papasjqh.webp"
+    },
+    {
+      "id": 306,
+      "nombre": "PAPAS FRITAS GRANDE 5 QUESOS",
+      "precios": {
+        "": 8500
+      },
+      "imagen": "/images/pizzas/papas5quesos.webp"
+    }
+  ]
+}

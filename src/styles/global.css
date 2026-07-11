@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap');
+
+@theme {
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Montserrat", sans-serif;
+  --color-charly-dark: #5B1414;
+  --color-charly-accent: #E95420;
+  --color-charly-yellow: #F7D147;
+  --color-charly-brown: #AD5932;
+  --color-charly-bg: #FAF6F0;
+  --color-charly-bg-dark: #0a0a0a;
+  --color-charly-text: #2A211F;
+  --color-charly-text-dark: #E5E5E5;
+}
+
+body {
+  @apply bg-charly-bg-dark text-charly-text-dark font-body transition-colors duration-300;
+}
+
+h1, h2, h3 {
+  @apply font-heading;
+}

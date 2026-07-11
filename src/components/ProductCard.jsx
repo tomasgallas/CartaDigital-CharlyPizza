@@ -1,18 +1,20 @@
 import React from 'react';
 
 const ProductCard = ({ item, base }) => {
-  // Aseguramos que la ruta de la imagen comience con la base path
-  const imageUrl = item.imagen ? `${base}${item.imagen.startsWith('/') ? item.imagen.slice(1) : item.imagen}` : null;
+  // Construcción robusta de la ruta de la imagen
+  const baseUrl = base ? base.replace(/\/$/, '') : '';
+  const imagePath = item.imagen ? item.imagen.replace(/^\//, '') : '';
+  const imageUrl = item.imagen ? `${baseUrl}/${imagePath}` : null;
 
   return (
     <div className="border border-white/5 p-5 mb-5 rounded-2xl bg-gray-900/40 shadow-lg backdrop-blur-sm transition-all hover:bg-gray-800/60 hover:border-charly-accent/20">
-      <div className="flex gap-5">
+      <div className="flex flex-col sm:flex-row gap-5">
         {imageUrl && (
-          <div className="w-28 h-28 flex-shrink-0">
+          <div className="w-full sm:w-28 sm:h-28 flex-shrink-0">
             <img 
               src={imageUrl} 
               alt={item.nombre} 
-              className="w-full h-full object-cover rounded-xl border border-white/10 shadow-md aspect-video" 
+              className="w-full h-48 sm:h-full object-cover rounded-xl border border-white/10 shadow-md" 
             />
           </div>
         )}

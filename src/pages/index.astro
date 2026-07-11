@@ -12,9 +12,9 @@ const base = import.meta.env.BASE_URL;
 		<title>Charly Pizza - Carta Digital</title>
 	</head>
 	<body class="bg-gray-950 text-white">
-		<header class="p-6 text-center border-b border-white/5 bg-gray-900/50 backdrop-blur-md sticky top-0 z-10">
-			<img src={`${base}Logo.png`} alt="Charly Pizza Logo" class="mx-auto h-24 w-auto mb-2 drop-shadow-2xl" />
-			<h1 class="text-3xl font-bold tracking-tight text-white">Menú Digital</h1>
+		<header class="p-3 text-center border-b border-white/5 bg-gray-900/50 backdrop-blur-md sticky top-0 z-10">
+			<img src={`${base}Logo.png`} alt="Charly Pizza Logo" class="mx-auto h-16 w-auto mb-1 drop-shadow-2xl" />
+			<h1 class="text-xl font-bold tracking-tight text-white">Menú Digital</h1>
 		</header>
 		<main class="p-4">
 			<Menu client:load base={base} />

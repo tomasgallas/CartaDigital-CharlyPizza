@@ -86,9 +86,9 @@
       "nombre": "PIZZA MARGARITA",
       "descripcion": "Mozzarella, tomate triturado, albahaca fresca, aceite de oliva",
       "precios": {
-        "4 Porciones": 7000,
-        "8 Porciones": 13500,
-        "12 Porciones": 19500
+        "4 Porc.": 7000,
+        "8 Porc.": 13500,
+        "12 Porc.": 19500
       },
       "imagen": "/images/pizzas/pizza-margarita.webp"
     },
@@ -97,9 +97,9 @@
       "nombre": "PIZZA CHARLY VERDURAS",
       "descripcion": "Tomate triturado, mozzarella, aceitunas, verduras asadas (pimiento,cebolla,morrón,berenjena)",
       "precios": {
-        "4 Porciones": 7500,
-        "8 Porciones": 14000,
-        "12 Porciones": 19500
+        "4 Porc.": 7500,
+        "8 Porc.": 14000,
+        "12 Porc.": 19500
       },
       "imagen": "/images/pizzas/pizza-verduras.webp"
     },
@@ -108,9 +108,9 @@
       "nombre": "PIZZA SPACIAL CHARLY'S",
       "descripcion": "Mozzarella, tomate triturado, jamón cocido, morrón, huevo, aceitunas",
       "precios": {
-        "4 Porciones": 8500,
-        "8 Porciones": 16000,
-        "12 Porciones": 24000
+        "4 Porc.": 8500,
+        "8 Porc.": 16000,
+        "12 Porc.": 24000
       },
       "imagen": "/images/pizzas/pizza-spacial.webp"
     },
@@ -119,9 +119,9 @@
       "nombre": "PIZZA PALMITOS",
       "descripcion": "Masa madre, tomate, muzzarella, jamón, palmitos, morrón, huevo, salsa golf",
       "precios": {
-        "4 Porciones": 8500,
-        "8 Porciones": 16000,
-        "12 Porciones": 24000
+        "4 Porc.": 8500,
+        "8 Porc.": 16000,
+        "12 Porc.": 24000
       },
       "imagen": "/images/pizzas/pizza-palmitos.webp"
     },
@@ -130,9 +130,9 @@
       "nombre": "PIZZA 4 MIL QUESOS",
       "descripcion": "Tomate, muzzarella, sardo, roquefort, parmesano",
       "precios": {
-        "4 Porciones": 8500,
-        "8 Porciones": 16000,
-        "12 Porciones": 24000
+        "4 Porc.": 8500,
+        "8 Porc.": 16000,
+        "12 Porc.": 24000
       },
       "imagen": "/images/pizzas/pizza-4quesos.webp"
     },
@@ -141,9 +141,9 @@
       "nombre": "PIZZA LOCO BETO",
       "descripcion": "Tomate, muzzarella, sardo, jamón crudo, rúcula, aceite oliva",
       "precios": {
-        "4 Porciones": 8500,
-        "8 Porciones": 16000,
-        "12 Porciones": 24000
+        "4 Porc.": 8500,
+        "8 Porc.": 16000,
+        "12 Porc.": 24000
       },
       "imagen": "/images/pizzas/pizza-locobeto.webp"
     },
@@ -152,9 +152,9 @@
       "nombre": "PIZZA AMERICANA",
       "descripcion": "Tomate, muzzarella, panceta, huevo frito, barbacoa",
       "precios": {
-        "4 Porciones": 8500,
-        "8 Porciones": 16000,
-        "12 Porciones": 24000
+        "4 Porc.": 8500,
+        "8 Porc.": 16000,
+        "12 Porc.": 24000
       },
       "imagen": "/images/pizzas/pizza-american.webp"
     },
@@ -163,9 +163,9 @@
       "nombre": "PIZZA NAPO CHARLY",
       "descripcion": "Tomate, muzzarella, tomate en rodajas, chorizo picante",
       "precios": {
-        "4 Porciones": 7000,
-        "8 Porciones": 14000,
-        "12 Porciones": 19000
+        "4 Porc.": 7000,
+        "8 Porc.": 14000,
+        "12 Porc.": 19000
       },
       "imagen": "/images/pizzas/pizza-napo.webp"
     },
@@ -174,9 +174,9 @@
       "nombre": "PIZZA PEPPERONI",
       "descripcion": "Tomate, muzzarella, calabresa, aceitunas",
       "precios": {
-        "4 Porciones": 8000,
-        "8 Porciones": 15500,
-        "12 Porciones": 23000
+        "4 Porc.": 8000,
+        "8 Porc.": 15500,
+        "12 Porc.": 23000
       },
       "imagen": "/images/pizzas/pizza-peperoni.webp"
     },
@@ -185,9 +185,9 @@
       "nombre": "PIZZA ANANA",
       "descripcion": "Tomate, muzzarella, jamón, ananá, azúcar mascabo, cerezas",
       "precios": {
-        "4 Porciones": 8500,
-        "8 Porciones": 17000,
-        "12 Porciones": 24500
+        "4 Porc.": 8500,
+        "8 Porc.": 17000,
+        "12 Porc.": 24500
       },
       "imagen": "/images/pizzas/pizza-anana.webp"
     },
@@ -196,9 +196,9 @@
       "nombre": "PIZZA FUGAZETA",
       "descripcion": "Masa madre, muzzarella, jamón, cebolla salteada, aceitunas",
       "precios": {
-        "4 Porciones": 8000,
-        "8 Porciones": 15500,
-        "12 Porciones": 23000
+        "4 Porc.": 8000,
+        "8 Porc.": 15500,
+        "12 Porc.": 23000
       },
       "imagen": "/images/pizzas/pizza-fugazeta.webp"
     },
@@ -207,9 +207,9 @@
       "nombre": "PIZZA GAUCHO CARLOS",
       "descripcion": "Masa madre, muzzarella, jamón, lomo ternera, mayonesa de ajo, aceitunas",
       "precios": {
-        "4 Porciones": 9000,
-        "8 Porciones": 17000,
-        "12 Porciones": 25000
+        "4 Porc.": 9000,
+        "8 Porc.": 17000,
+        "12 Porc.": 25000
       },
       "imagen": "/images/pizzas/pizza-gauchocarlos.webp"
     }
@@ -297,49 +297,42 @@
   "papas": [
     {
       "id": 301,
-      "nombre": "PAPAS FRITAS MEDIANA",
+      "nombre": "PAPAS FRITAS ",
       "precios": {
-        "": 5000
-      },
-      "imagen": "/images/pizzas/papas.webp"
-    },
-    {
-      "id": 302,
-      "nombre": "PAPAS FRITAS GRANDE",
-      "precios": {
-        "": 7000
+        "MEDIANA": 5000,
+        "GRANDE": 7000
       },
       "imagen": "/images/pizzas/papas.webp"
     },
     {
       "id": 303,
-      "nombre": "PAPAS FRITAS GRANDE PROVENZAL",
+      "nombre": "PAPAS FRITAS  PROVENZAL",
       "precios": {
-        "": 7500
+        "GRANDE": 7500
       },
       "imagen": "/images/pizzas/papasprovenzal.webp"
     },
     {
       "id": 304,
-      "nombre": "PAPAS FRITAS GRANDE SALSA CHEDDAR",
+      "nombre": "PAPAS FRITAS  SALSA CHEDDAR",
       "precios": {
-        "": 8000
+        "GRANDE": 8000
       },
       "imagen": "/images/pizzas/papascheddar.webp"
     },
     {
       "id": 305,
-      "nombre": "PAPAS FRITAS GRANDE JAMON, QUESO Y HUEVO",
+      "nombre": "PAPAS FRITAS  JAMON, QUESO Y HUEVO",
       "precios": {
-        "": 8500
+        "GRANDE": 8500
       },
       "imagen": "/images/pizzas/papasjqh.webp"
     },
     {
       "id": 306,
-      "nombre": "PAPAS FRITAS GRANDE 5 QUESOS",
+      "nombre": "PAPAS FRITAS  5 QUESOS",
       "precios": {
-        "": 8500
+        "GRANDE": 8500
       },
       "imagen": "/images/pizzas/papas5quesos.webp"
     }

@@ -1,22 +1,14 @@
-## Development
+# OpenCode Agent Instructions - Charly Pizza Carta Digital
 
-When starting the dev server, use background mode:
+## Workspace
+- App located in `/CartaDigital-CharlyPizza-App/`. Execute all commands (npm, git) there.
 
-```
-astro dev --background
-```
+## Deployment & Infrastructure
+- **GitHub Pages:** Deployment is to a subpath.
+- **Base Path:** `astro.config.mjs` MUST define `base: '/CartaDigital-CharlyPizza/'`. Do not remove or change.
+- **CI/CD:** GitHub Actions (`.github/workflows/deploy.yml`) requires `node-version: 22`.
 
-Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
-
-## Documentation
-
-Full documentation: https://docs.astro.build
-
-Consult these guides before working on related tasks:
-
-- [Adding pages, dynamic routes, or middleware](https://docs.astro.build/en/guides/routing/)
-- [Working with Astro components](https://docs.astro.build/en/basics/astro-components/)
-- [Using React, Vue, Svelte, or other framework components](https://docs.astro.build/en/guides/framework-components/)
-- [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
-- [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
-- [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+## Development Quirks
+- **Images:** Assets must be in `public/`.
+- **URL Paths:** When referencing images in React components, prepend the `base` prop (passed from Astro pages, derived from `import.meta.env.BASE_URL`) to ensure correct routing in GitHub Pages.
+- **Frameworks:** Astro + React (via `@astrojs/react`) + Tailwind CSS (via `@tailwindcss/vite`).

@@ -1,13 +1,16 @@
 import React from 'react';
 
-const ProductCard = ({ item }) => {
+const ProductCard = ({ item, base }) => {
+  // Aseguramos que la ruta de la imagen comience con la base path
+  const imageUrl = item.imagen ? `${base}${item.imagen.startsWith('/') ? item.imagen.slice(1) : item.imagen}` : null;
+
   return (
     <div className="border border-white/5 p-5 mb-5 rounded-2xl bg-gray-900/40 shadow-lg backdrop-blur-sm transition-all hover:bg-gray-800/60 hover:border-charly-accent/20">
       <div className="flex gap-5">
-        {item.imagen && (
+        {imageUrl && (
           <div className="w-28 h-28 flex-shrink-0">
             <img 
-              src={item.imagen} 
+              src={imageUrl} 
               alt={item.nombre} 
               className="w-full h-full object-cover rounded-xl border border-white/10 shadow-md aspect-video" 
             />

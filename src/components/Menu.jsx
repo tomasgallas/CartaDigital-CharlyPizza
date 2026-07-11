@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import ProductCard from './ProductCard';
 import menuData from '../data/menu.json';
 
-const Menu = () => {
+const Menu = ({ base }) => {
   const [activeCategory, setActiveCategory] = useState('burguers');
 
   return (
@@ -24,7 +24,7 @@ const Menu = () => {
       </div>
       <div className="animate-fade-in space-y-2">
         {menuData[activeCategory].map((item) => (
-          <ProductCard key={item.id} item={item} />
+          <ProductCard key={item.id} item={item} base={base} />
         ))}
       </div>
     </div>

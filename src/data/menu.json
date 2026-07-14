@@ -1,85 +1,4 @@
 {
-  "burguers": [
-    {
-      "id": 1,
-      "nombre": "BURGER CLASSIC + FRITAS",
-      "descripcion": "Pan de papa, cheddar, medallón de carne, tomate, lechuga, mayo de ajo",
-      "precios": {
-        "simple": 8000,
-        "doble": 10000
-      },
-      "imagen": "/images/pizzas/Burger.webp"
-    },
-    {
-      "id": 2,
-      "nombre": "BURGER CHARLY VERDURAS + FRITAS",
-      "descripcion": "Pan de papa, muzzarella, verduras asadas, medallón de carne, tomate, lechuga, mayo de ajo",
-      "precios": {
-        "simple": 9000,
-        "doble": 11000
-      },
-      "imagen": "/images/pizzas/Burger.webp"
-    },
-    {
-      "id": 3,
-      "nombre": "BURGER NAPO + FRITAS",
-      "descripcion": "Pan de papa, muzzarella, tomate triturado, medallón de carne, tomate, lechuga, mayo de ajo",
-      "precios": {
-        "simple": 9000,
-        "doble": 11000
-      },
-      "imagen": "/images/pizzas/Burger.webp"
-    },
-    {
-      "id": 4,
-      "nombre": "BURGER ESPACIAL + FRITAS",
-      "descripcion": "Pan de papa, huevo, queso tybo, jamón cocido, medallón de carne, tomate, lechuga, mayo de ajo",
-      "precios": {
-        "simple": 10000,
-        "doble": 12000
-      },
-      "imagen": "/images/pizzas/Burger.webp"
-    },
-    {
-      "id": 5,
-      "nombre": "BURGER BACON + FRITAS",
-      "descripcion": "Pan de papa, bacon, queso cheddar, medallón de carne, barbacoa",
-      "precios": {
-        "simple": 10000,
-        "doble": 12000
-      },
-      "imagen": "/images/pizzas/Burger.webp"
-    },
-    {
-      "id": 6,
-      "nombre": "BURGER CARAMELO + FRITAS",
-      "descripcion": "Pan de papa, cebolla caramelizada, medallón de carne, tomate, lechuga, ketchup",
-      "precios": {
-        "simple": 9000,
-        "doble": 11000
-      },
-      "imagen": "/images/pizzas/Burger.webp"
-    },
-    {
-      "id": 7,
-      "nombre": "BURGER 4 QUESOS + FRITAS",
-      "descripcion": "Pan de papa, (mozzarella, sardo, parmesano, roquefort), medallón de carne, tomate, lechuga, mayo de ajo",
-      "precios": {
-        "simple": 9500,
-        "doble": 11500
-      },
-      "imagen": "/images/pizzas/Burger.webp"
-    },
-    {
-      "id": 8,
-      "nombre": "BURGER VEGETARIANA + FRITAS",
-      "descripcion": "Pan de papa, queso cheddar, medallón casero (lenteja, zapallo y ajo), lechuga, tomate, mayo de ajo",
-      "precios": {
-        "simple": 8000
-      },
-      "imagen": "/images/pizzas/Burger.webp"
-    }
-  ],
   "pizzas": [
     {
       "id": 101,
@@ -292,6 +211,87 @@
         "": 17000
       },
       "imagen": "/images/pizzas/lomo-clasico.webp"
+    }
+  ],
+  "burgers": [
+    {
+      "id": 1,
+      "nombre": "BURGER CLASSIC + FRITAS",
+      "descripcion": "Pan de papa, cheddar, medallón de carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "simple": 8000,
+        "doble": 10000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 2,
+      "nombre": "BURGER CHARLY VERDURAS + FRITAS",
+      "descripcion": "Pan de papa, muzzarella, verduras asadas, medallón de carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "simple": 9000,
+        "doble": 11000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 3,
+      "nombre": "BURGER NAPO + FRITAS",
+      "descripcion": "Pan de papa, muzzarella, tomate triturado, medallón de carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "simple": 9000,
+        "doble": 11000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 4,
+      "nombre": "BURGER ESPACIAL + FRITAS",
+      "descripcion": "Pan de papa, huevo, queso tybo, jamón cocido, medallón de carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "simple": 10000,
+        "doble": 12000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 5,
+      "nombre": "BURGER BACON + FRITAS",
+      "descripcion": "Pan de papa, bacon, queso cheddar, medallón de carne, barbacoa",
+      "precios": {
+        "simple": 10000,
+        "doble": 12000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 6,
+      "nombre": "BURGER CARAMELO + FRITAS",
+      "descripcion": "Pan de papa, cebolla caramelizada, medallón de carne, tomate, lechuga, ketchup",
+      "precios": {
+        "simple": 9000,
+        "doble": 11000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 7,
+      "nombre": "BURGER 4 QUESOS + FRITAS",
+      "descripcion": "Pan de papa, (mozzarella, sardo, parmesano, roquefort), medallón de carne, tomate, lechuga, mayo de ajo",
+      "precios": {
+        "simple": 9500,
+        "doble": 11500
+      },
+      "imagen": "/images/pizzas/Burger.webp"
+    },
+    {
+      "id": 8,
+      "nombre": "BURGER VEGETARIANA + FRITAS",
+      "descripcion": "Pan de papa, queso cheddar, medallón casero (lenteja, zapallo y ajo), lechuga, tomate, mayo de ajo",
+      "precios": {
+        "simple": 8000
+      },
+      "imagen": "/images/pizzas/Burger.webp"
     }
   ],
   "papas": [

@@ -3,7 +3,7 @@ import ProductCard from './ProductCard';
 import menuData from '../data/menu.json';
 
 const Menu = ({ base }) => {
-  const [activeCategory, setActiveCategory] = useState('burguers');
+  const [activeCategory, setActiveCategory] = useState('pizzas');
 
   return (
     <div className="max-w-2xl mx-auto">
@@ -12,11 +12,10 @@ const Menu = ({ base }) => {
           <button
             key={cat}
             onClick={() => setActiveCategory(cat)}
-            className={`px-6 py-2.5 rounded-full font-bold transition-all whitespace-nowrap border text-sm ${
-              activeCategory === cat 
-                ? 'bg-charly-accent text-white border-charly-accent shadow-lg shadow-charly-accent/30' 
+            className={`px-6 py-2.5 rounded-full font-bold transition-all whitespace-nowrap border text-sm ${activeCategory === cat
+                ? 'bg-charly-accent text-white border-charly-accent shadow-lg shadow-charly-accent/30'
                 : 'bg-gray-900/50 text-gray-400 border-white/5 hover:border-gray-500'
-            }`}
+              }`}
           >
             {cat.toUpperCase()}
           </button>
